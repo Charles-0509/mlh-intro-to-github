@@ -1,0 +1,12 @@
+{
+  "name": "mlh-intro-to-github",
+  "version": "1.0.0",
+  "description": "Introduction to GitHub workflow practice project in TypeScript (branching, commits, Pull Request, and merge) for MLH Global Hack Week: Open Source Week.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/profile.ts",
+    "test": "node --test test/profile.test.ts"
+  },
+  "author": "Charles Smith (Charles-0509)",
+  "license": "MIT"
+}
